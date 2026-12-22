@@ -1,0 +1,20 @@
+{
+  "EXPERIMENT_NAME": "improved_k3_b4",
+  "KERNEL_SIZE": 3,
+  "NUM_BLOCKS": 4,
+  "BLUR_TRAIN": true,
+  "BLUR_SIGMA": 1.0,
+  "DOUBLE_CONV": true,
+  "RANDOM_ERASING": true,
+  "FLIP_TTA": true,
+  "NUM_EPOCHS": 70,
+  "BATCH_SIZE": 64,
+  "LR": 0.001,
+  "WEIGHT_DECAY": 0.01,
+  "DROPOUT": 0.4,
+  "LABEL_SMOOTHING": 0.1,
+  "VAL_FRACTION": 0.1,
+  "SEED": 42,
+  "RESULTS_ROOT": "/content/drive/MyDrive/Matura/results",
+  "RESULTS_DIR": "/content/drive/MyDrive/Matura/results/improved_k3_b4_2026-12-15_20-42"
+}

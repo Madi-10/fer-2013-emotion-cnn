@@ -1,0 +1,19 @@
+{
+  "EXPERIMENT_NAME": "kernel_7x7",
+  "KERNEL_SIZE": 7,
+  "NUM_BLOCKS": 4,
+  "BLUR_TRAIN": false,
+  "BLUR_SIGMA": 1.0,
+  "DOUBLE_CONV": true,
+  "RANDOM_ERASING": true,
+  "FLIP_TTA": true,
+  "NUM_EPOCHS": 70,
+  "BATCH_SIZE": 64,
+  "LR": 0.001,
+  "WEIGHT_DECAY": 0.01,
+  "DROPOUT": 0.4,
+  "LABEL_SMOOTHING": 0.1,
+  "VAL_FRACTION": 0.1,
+  "SEED": 42,
+  "OUT_DIR": "/kaggle/working/kernel_7x7_2026-12-16_17-21"
+}
